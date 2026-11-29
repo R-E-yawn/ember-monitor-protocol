@@ -1,0 +1,16 @@
+*
+!*/
+!.gitignore
+!README.md
+!smoke.py
+!experiments/E0048/preflight.py
+!experiments/E0051/implementation/ember.py
+!experiments/E0052/implementation/design.py
+!experiments/E0052/implementation/freeze.py
+!experiments/E0052/implementation/metrics.py
+!experiments/E0052/implementation/run.py
+!experiments/E0052/implementation/workspace.py
+!experiments/E0052/package/Control-Tower-LICENSE.txt
+!experiments/E0052/package/passive-rubric.md
+.venv/
+__pycache__/
